@@ -1,0 +1,83 @@
+html {
+    font-size: 10px; 
+    font-family:
+        "Segoe UI",
+        "Microsoft YaHei",
+        system-ui,
+        sans-serif;
+    background-color: #b5c5d3;
+}
+/* -------------------- 字体 Font -------------------- */
+/* font-family: 定义字体优先顺序
+   - 系统字体直接写名字即可： "Microsoft YaHei", Arial, sans-serif
+   - 本地字体文件必须先用 @font-face 注册名字
+   - Google Fonts 通过 <link> 引入 CSS 后可直接使用字体名字
+*/
+/* -------------------- 颜色 Color -------------------- */
+/* CSS 颜色表示方式：
+   - 关键字： black, white, red, blue ...
+   - 十六进制： #RRGGBB 或简写 #RGB
+   - RGB / RGBA： rgb(255,0,0), rgba(0,0,0,0.5)
+   - HSL / HSLA： hsl(210,100%,50%), hsla(...,0.5)
+*/
+
+h1 {
+  font-size: 60px;
+  text-align: center;/*left / center / right / justify*/
+  margin: 0;
+  padding: 20px 0;
+  color: #b8910f;
+  text-shadow: 3px 3px 1px rgb(222, 206, 150);/*水平偏移量：向右为正值;垂直偏移量：向下为正值;阴影的模糊半径*/
+}
+
+h2 {
+  font-size: 20px;
+  text-align: right;
+}
+
+p,
+li {
+  font-size: 16px;
+  line-height: 2;
+  letter-spacing: 1px;
+}
+
+body {
+  width: 1640px;
+  margin: 0 auto;
+  background-color: #e39cc5;
+  padding: 0 20px 20px 20px;
+  border: 5px solid black;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+}
+/* -------------------- 盒模型 Box Model -------------------- */
+/* 一个元素包含四层（从里到外）：
+   content  : 实际内容（文字、图片等）
+   padding  : 内容与边框之间的空白
+   border   : 边框宽度和样式
+   margin   : 元素外的空白，影响元素间距离
+*/
+/* -------------------- border-style 可选值 -------------------- */
+/* solid   : 实线
+   dashed  : 虚线
+   dotted  : 点线
+   double  : 双线
+   groove  : 凹槽效果（3D）
+   ridge   : 凸起效果（3D）
+   inset   : 内陷效果（3D）
+   outset  : 外凸效果（3D）
+   none    : 无边框
+   hidden  : 表格元素隐藏边框
+*/
+/* -------------------- margin 和 padding -------------------- */
+/* margin : 元素外的空白，影响布局和元素间距离
+   padding: 内容和边框之间的空白，增加内容距离边框
+   写法：
+   - margin: 上 右 下 左
+   - margin: 上下 左右 (两值写法)
+   - margin-left / margin-right / margin-top / margin-bottom 单独设置
+*/
